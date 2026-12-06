@@ -1,0 +1,295 @@
+:root {
+    --purple: #5b3a91;
+    --light-purple: #7654a8;
+    --dark-purple: #352152;
+    --lavender: #eee8f7;
+    --soft-white: #f8f6fc;
+    --white: #ffffff;
+    --text: #333333;
+    --gray: #707070;
+    --border: #ded6ea;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--dark-purple);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ── Top Bar ── */
+body > p:first-child {
+    background-color: #2a1840;
+    color: #c9bde0;
+    padding: 7px 6%;
+    font-size: 13px;
+}
+
+body > hr:nth-of-type(1),
+body > hr:nth-of-type(2),
+body > hr:nth-of-type(3) {
+    display: none;
+}
+
+/* ── Header ── */
+body > h1 {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--white);
+    font-size: 22px;
+    padding: 22px 6% 4px;
+}
+
+body > h1 + p {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #b8a8d4;
+    font-size: 13px;
+    padding: 0 6% 4px;
+}
+
+body > h1 + p + p {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: var(--lavender);
+    font-size: 13px;
+    letter-spacing: 2px;
+    padding: 0 6% 18px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* ── Nav ── */
+ul {
+    background-color: var(--purple);
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0;
+}
+
+ul li a {
+    display: block;
+    color: white;
+    padding: 13px 19px;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+ul li a:hover {
+    background-color: var(--dark-purple);
+}
+
+ul li:last-child a {
+    background-color: var(--light-purple);
+}
+
+body > h2 {
+    display: block;
+    max-width: 420px;
+    margin: 50px auto 0;
+    background-color: var(--white);
+    border-radius: 16px 16px 0 0;
+    padding: 36px 40px 0;
+    color: var(--dark-purple);
+    font-size: 26px;
+}
+
+body > h2 + p {
+    display: block;
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 6px 40px 22px;
+    color: var(--gray);
+    font-size: 13px;
+}
+
+/* ── Form ── */
+form {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 0 40px 0;
+}
+
+form label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 6px;
+}
+
+form input[type="email"] {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background-color: var(--soft-white);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.25s;
+    display: block;
+}
+
+form input[type="email"]:focus {
+    border-color: var(--purple);
+    background-color: var(--white);
+}
+
+/* hide the <br><br> gap inside form */
+form br {
+    display: none;
+}
+
+form input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 18px;
+    background-color: var(--purple);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+    margin-bottom: 10px;
+    display: block;
+}
+
+form input[type="submit"]:hover {
+    background-color: var(--dark-purple);
+    transform: translateY(-2px);
+}
+
+form input[type="reset"] {
+    width: 100%;
+    padding: 11px;
+    background-color: var(--soft-white);
+    color: var(--gray);
+    border: 1.5px solid var(--border);
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+    transition: background 0.3s;
+    display: block;
+    margin-bottom: 28px;
+}
+
+form input[type="reset"]:hover {
+    background-color: var(--lavender);
+}
+
+/* ── Below form: two <p> links ── */
+form + br {
+    display: none;
+}
+
+form + br + p {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 10px 40px;
+    font-size: 13px;
+    color: var(--gray);
+}
+
+form + br + p + p {
+    max-width: 420px;
+    margin: 0 auto;
+    background-color: var(--white);
+    padding: 10px 40px 36px;
+    font-size: 13px;
+    color: var(--gray);
+    border-radius: 0 0 16px 16px;
+    margin-bottom: 50px;
+}
+
+form + br + p a,
+form + br + p + p a {
+    color: var(--purple);
+    font-weight: 600;
+}
+
+form + br + p a:hover,
+form + br + p + p a:hover {
+    text-decoration: underline;
+}
+
+
+body > hr:last-of-type {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    background-color: #2a1840;
+}
+
+/* ── Footer ── */
+body > h3 {
+    color: white;
+    font-size: 15px;
+}
+
+body > h3:nth-of-type(1) {
+    background-color: #2a1840;
+    padding: 40px 6% 8px;
+}
+
+body > h3:nth-of-type(2) {
+    background-color: #2a1840;
+    padding: 24px 6% 8px;
+}
+
+body > h3:nth-of-type(3) {
+    background-color: #2a1840;
+    padding: 24px 6% 8px;
+}
+
+body > h3 + p,
+body > h3 ~ p {
+    background-color: #2a1840;
+    color: #c9bde0;
+    font-size: 13px;
+    padding: 2px 6%;
+}
+
+body > h3:nth-of-type(2) + a,
+body > h3:nth-of-type(2) + a ~ a {
+    background-color: #2a1840;
+    color: #c9bde0;
+    font-size: 13px;
+    padding: 2px 6%;
+    display: inline-block;
+}
+
+body > h3:nth-of-type(2) + a:hover,
+body > h3:nth-of-type(2) + a ~ a:hover {
+    color: white;
+}
+
+body > h3:last-of-type ~ p {
+    background-color: #2a1840;
+    color: #c9bde0;
+    font-size: 13px;
+    padding: 2px 6%;
+}
+
+body > p:last-child {
+    background-color: #2a1840;
+    color: #9989ba;
+    font-size: 12px;
+    padding: 12px 6%;
+    text-align: center;
+}

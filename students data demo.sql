@@ -1,0 +1,1 @@
+SELECT * FROM digital_notice_board.students;

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration — Digital Notice Board</title>
+        <link rel="stylesheet" href="registeration.css">
+    </head>
+    <body>
+
+        <div class="form-container">
+
+            <div class="form-header">
+                <h1>Digital Notice Board</h1>
+                <p>Student Registration Form</p>
+            </div>
+
+            <form id="regForm" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input id="name" name="name" type="text" placeholder="Enter Your Name" required>
+                    <span class="error-msg" id="err-name">Please enter your full name.</span>
+                </div>
+
+                <div class="form-group">
+    <label for="password">Password</label>
+
+    <input
+        id="password"
+        name="password"
+        type="password"
+        placeholder="Create a password"
+            minlength="8"
+            required>
+</div>
+
+                <div class="form-group">
+                    <label for="email">Email ID</label>
+                    <input id="email" name="email" type="email" placeholder="Enter Your College Email ID" required>
+                    <span class="error-msg" id="err-email">Please enter a valid email address.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="mobile">Mobile Number</label>
+                    <input id="mobile" name="mobile" type="text" placeholder="Enter Your Mobile Number" maxlength="10" required>
+                    <span class="error-msg" id="err-mobile">Please enter a valid 10-digit mobile number.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="rollno">Roll No.</label>
+                    <input id="rollno" name="rollno" type="text" placeholder="Enter Your Roll Number" required>
+                    <span class="error-msg" id="err-rollno">Please enter your roll number.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department" name="department" required>
+                        <option value="">-- Select Department --</option>
+                        <optgroup label="B.E. / B.Tech">
+                            <option value="CSE">Computer Science and Engineering (CSE)</option>
+                            <option value="AIML">Artificial Intelligence and Machine Learning (AI &amp; ML)</option>
+                            <option value="IT">Information Technology (IT)</option>
+                            <option value="ECE">Electronics and Telecommunication / Communication Engineering (ECE)</option>
+                            <option value="CIVIL">Civil Engineering</option>
+                            <option value="MECH">Mechanical Engineering</option>
+                            <option value="ROBOTICS">Robotics and Automation</option>
+                        </optgroup>
+                        <optgroup label="M.E. / M.Tech">
+                            <option value="CSE_ME">Computer Science and Engineering (M.E. / M.Tech)</option>
+                            <option value="CNIS">Computer Networks and Internet Security</option>
+                            <option value="ECE_ME">Electronics and Telecommunication Engineering (M.E. / M.Tech)</option>
+                            <option value="STRUCT">Structural Engineering</option>
+                            <option value="MECHDES">Mechanical Design Engineering</option>
+                            <option value="MFG">Manufacturing Engineering</option>
+                        </optgroup>
+                    </select>
+                    <span class="error-msg" id="err-department">Please select your department.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Year</label>
+                    <select id="year" name="year" required>
+                        <option value="">-- Select Year --</option>
+                        <option value="FY">FY — First Year</option>
+                        <option value="SY">SY — Second Year</option>
+                        <option value="TY">TY — Third Year</option>
+                        <option value="LY">Final Year / B.Tech — Fourth Year</option>
+                    </select>
+                    <span class="error-msg" id="err-year">Please select your year.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="source">From Where Did You Find Us?</label>
+                    <textarea id="source" name="source" placeholder="Enter the platform from where you got to know about us!" rows="3"></textarea>
+                </div>
+
+                <div class="btn-row">
+                    <input type="submit" value="Register">
+                    <input type="reset" value="Clear">
+                </div>
+            </form>
+    <script src="js/register.js"></script>
+    </body>
+</html>

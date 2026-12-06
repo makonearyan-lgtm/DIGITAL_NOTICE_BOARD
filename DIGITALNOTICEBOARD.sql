@@ -1,0 +1,2 @@
+CREATE DATABASE digital_notice_board;
+USE digital_notice_board;
