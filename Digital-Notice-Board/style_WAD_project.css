@@ -1,0 +1,13 @@
+.navclass {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: nowrap;
+    background-color: burlywood;
+    border: 6px solid;
+    border-color: antiquewhite;
+}
+h3{
+    color: chocolate;
+}

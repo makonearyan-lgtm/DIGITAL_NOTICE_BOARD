@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <form action="register.php" method="post">
+            <label for="name">Full Name </label>
+            <br>
+            <input id="name" type="text" placeholder="Enter Your Name" required>
+            <br><br>
+            <label for="Email">Email ID </label>
+            <br>
+            <input id="Email" type="email" placeholder="Enter Your College Email ID" required>
+            <br><br>
+            <label for="Mobile Number">Mobile Number </label>
+            <br>
+            <input id="Mobile Number" type="text" placeholder="Enter Your Mobile Number" maxlength="10" required>
+            <br><br>
+            <label for="Roll no.">Roll no. </label>
+            <br>
+            <input id="Roll no." type="text" placeholder="Enter Your Roll Number" required>
+            <br><br>
+            <label>Department </label>
+            <br>
+            <select required>
+                <option>Computer Science and Engineering (CSE) (B.E. / B.Tech) </option>
+                <option>Artificial Intelligence and Machine Learning (AI & ML)</option>
+                <option>Information Technology (IT)</option>
+                <option>Electronics and Telecommunication / Communication Engineering (ECE)  (B.E. / B.Tech) </option>
+                <option>Civil Engineering</option>
+                <option>Mechanical Engineering</option>
+                <option>Robotics and Automation (or Automation Engineering)</option>
+                <option>Computer Science and Engineering(M.E. / M.Tech)</option>
+                <option>Computer Networks and Internet Security</option>
+                <option>Electronics and Telecommunication Engineering(M.E. / M.Tech)</option>
+                <option>Structural Engineering</option>
+                <option>Mechanical Design Engineering</option>
+                <option>Manufacturing Engineering</option>
+            </select>
+            <br><br>
+            <label>Year </label>
+            <br>
+            <select required>
+                <option>FY — First Year</option>
+                <option>SY — Second Year</option>
+                <option>TY — Third Year</option>
+                <option>Final Year / B.Tech — Fourth Year</option>
+            </select>
+            <br><br>
+            <label>From Where You Find Us?</label>
+            <br>
+            <textarea placeholder="Enter the PLatform from where you got to know about us!" rows="2" cols="68"></textarea>
+            <br><br>
+
+            <input type="submit" value="Register">
+            <input type="reset" value="Clear">
+            <br><br>
+        </form>
+    </head>
+</html>
